@@ -1,0 +1,50 @@
+# Copyright (C) 2026 SharpEmu Emulator Project
+# SPDX-License-Identifier: GPL-2.0-or-later
+
+name: Remove expired nightlies
+
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cleanup
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    name: Delete releases whose CI artifact expired
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    steps:
+      - name: Delete expired releases
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+
+          now="$(date -u +%s)"
+          gh api --paginate "repos/${GITHUB_REPOSITORY}/releases?per_page=100" \
+            --jq '.[] | [.tag_name, (try ((.body // "") | capture("(?m)^Expires: (?<at>[0-9TZ:.+-]+)").at) catch "")] | @tsv' \
+            > releases.tsv
+
+          deleted=0
+          while IFS=$'\t' read -r tag expires; do
+            if [ -z "${expires}" ]; then
+              echo "::warning::${tag} has no Expires line; keeping it."
+              continue
+            fi
+
+            if [ "$(date -u -d "${expires}" +%s)" -le "${now}" ]; then
+              gh release delete "${tag}" --cleanup-tag --yes -R "${GITHUB_REPOSITORY}"
+              echo "Deleted ${tag} (expired ${expires})."
+              deleted=$((deleted + 1))
+            fi
+          done < releases.tsv
+
+          echo "Deleted ${deleted} expired release(s)."
