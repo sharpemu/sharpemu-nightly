@@ -1,0 +1,51 @@
+# Copyright (C) 2026 SharpEmu Emulator Project
+# SPDX-License-Identifier: GPL-2.0-or-later
+
+name: Update download links
+
+on:
+  release:
+    types: [published, deleted]
+  workflow_run:
+    workflows: ["Remove expired nightlies"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme
+  cancel-in-progress: true
+
+jobs:
+  readme:
+    name: Point the README at the newest nightlies
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Update download links
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+
+          bash .github/scripts/update-readme.sh "${GITHUB_REPOSITORY}" README.md
+
+          if git diff --quiet -- README.md; then
+            echo "README already points at the newest nightlies."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "[CI] Update the nightly download links" -- README.md
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+          echo "README updated."
