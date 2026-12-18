@@ -11,13 +11,13 @@ The newest nightly build for each platform. This list updates itself after every
 
 ### Windows
 
-- **[Download for Windows (x64)](https://github.com/sharpemu/sharpemu-nightly/releases/download/win-x64-1d02158/sharpemu-win-x64-1d02158.zip)** · `sharpemu-win-x64-1d02158.zip`  
-  Built from [`1d02158`](https://github.com/sharpemu/sharpemu/commit/1d02158c53f93f325b641b09be122354ac17dfb8) on 2026-12-18 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/win-x64-1d02158)
+- **[Download for Windows (x64)](https://github.com/sharpemu/sharpemu-nightly/releases/download/win-x64-17c8055/sharpemu-win-x64-17c8055.zip)** · `sharpemu-win-x64-17c8055.zip`  
+  Built from [`17c8055`](https://github.com/sharpemu/sharpemu/commit/17c8055f76505a6cd190e87c82cc29f492c012e1) on 2026-12-18 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/win-x64-17c8055)
 
 ### Linux
 
-- **[Download for Linux (x64)](https://github.com/sharpemu/sharpemu-nightly/releases/download/linux-x64-1d02158/sharpemu-linux-x64-1d02158.tar.gz)** · `sharpemu-linux-x64-1d02158.tar.gz`  
-  Built from [`1d02158`](https://github.com/sharpemu/sharpemu/commit/1d02158c53f93f325b641b09be122354ac17dfb8) on 2026-12-18 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/linux-x64-1d02158)
+- **[Download for Linux (x64)](https://github.com/sharpemu/sharpemu-nightly/releases/download/linux-x64-17c8055/sharpemu-linux-x64-17c8055.tar.gz)** · `sharpemu-linux-x64-17c8055.tar.gz`  
+  Built from [`17c8055`](https://github.com/sharpemu/sharpemu/commit/17c8055f76505a6cd190e87c82cc29f492c012e1) on 2026-12-18 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/linux-x64-17c8055)
 
 ### macOS
 
