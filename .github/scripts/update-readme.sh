@@ -27,7 +27,8 @@ trap 'rm -f "${section}" "${updated}"' EXIT
 
 latest() {
   STREAM="$1" gh api "repos/${repo}/releases?per_page=100" --jq '
-    [.[] | select(.draft | not) | select(.tag_name | test("^" + env.STREAM + "-[0-9a-f]{7,40}$"))][0]
+    [.[] | select(.draft | not) | select(.tag_name | test("^" + env.STREAM + "-[0-9a-f]{7,40}$"))]
+    | sort_by(.published_at) | last
     | select(. != null)
     | ((.body // "") | [scan("(?m)^([A-Za-z]+): *(.+)$")] | map({key: .[0], value: .[1]}) | from_entries) as $fields
     | [.html_url, (.assets[0].name // ""), (.assets[0].browser_download_url // ""),
