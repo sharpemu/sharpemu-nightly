@@ -11,8 +11,8 @@ The newest nightly build for each platform. This list updates itself after every
 
 ### Windows
 
-- **[Download for Windows (x64)](https://github.com/sharpemu/sharpemu-nightly/releases/download/win-x64-5499cad/sharpemu-win-x64-5499cad.zip)** · `sharpemu-win-x64-5499cad.zip`  
-  Built from [`5499cad`](https://github.com/sharpemu/sharpemu/commit/5499cad739f5f7d3bc4c8fe2caaa8ac252b9a8fe) on 2026-12-20 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/win-x64-5499cad)
+- **[Download for Windows (x64)](https://github.com/sharpemu/sharpemu-nightly/releases/download/win-x64-27e0830/sharpemu-win-x64-27e0830.zip)** · `sharpemu-win-x64-27e0830.zip`  
+  Built from [`27e0830`](https://github.com/sharpemu/sharpemu/commit/27e0830dc7ee75ce52a775a71243e98c7dca5528) on 2026-12-21 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/win-x64-27e0830)
 
 ### Linux
 
