@@ -21,10 +21,10 @@ The newest nightly build for each platform. This list updates itself after every
 
 ### macOS
 
-- **[Download the macOS app](https://github.com/sharpemu/sharpemu-nightly/releases/download/osx-x64-app-050d2eb/sharpemu-osx-x64-app-050d2eb.zip)** · `sharpemu-osx-x64-app-050d2eb.zip` — the `.app` bundle; pick this one if you are unsure.  
-  Built from [`050d2eb`](https://github.com/sharpemu/sharpemu-mac/commit/050d2eb3a4277247e996dd4ce78800655bc795a6) on 2026-12-22 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/osx-x64-app-050d2eb)
-- **[Download the macOS folder build](https://github.com/sharpemu/sharpemu-nightly/releases/download/osx-x64-050d2eb/sharpemu-osx-x64-050d2eb.tar.gz)** · `sharpemu-osx-x64-050d2eb.tar.gz` — the same build as a plain folder that runs the `SharpEmu` executable.  
-  Built from [`050d2eb`](https://github.com/sharpemu/sharpemu-mac/commit/050d2eb3a4277247e996dd4ce78800655bc795a6) on 2026-12-22 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/osx-x64-050d2eb)
+- **[Download the macOS app](https://github.com/sharpemu/sharpemu-nightly/releases/download/osx-x64-app-a9c8561/sharpemu-osx-x64-app-a9c8561.zip)** · `sharpemu-osx-x64-app-a9c8561.zip` — the `.app` bundle; pick this one if you are unsure.  
+  Built from [`a9c8561`](https://github.com/sharpemu/sharpemu-mac/commit/a9c85610d2d7855a743e9d83373a16aacfe4097f) on 2026-12-22 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/osx-x64-app-a9c8561)
+- **[Download the macOS folder build](https://github.com/sharpemu/sharpemu-nightly/releases/download/osx-x64-a9c8561/sharpemu-osx-x64-a9c8561.tar.gz)** · `sharpemu-osx-x64-a9c8561.tar.gz` — the same build as a plain folder that runs the `SharpEmu` executable.  
+  Built from [`a9c8561`](https://github.com/sharpemu/sharpemu-mac/commit/a9c85610d2d7855a743e9d83373a16aacfe4097f) on 2026-12-22 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/osx-x64-a9c8561)
 
 Looking for an older build? [All nightly builds](https://github.com/sharpemu/sharpemu-nightly/releases) stay on the releases page until their CI artifact expires.
 
