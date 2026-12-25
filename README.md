@@ -11,8 +11,8 @@ The newest nightly build for each platform. This list updates itself after every
 
 ### Windows
 
-- **[Download for Windows (x64)](https://github.com/sharpemu/sharpemu-nightly/releases/download/win-x64-ea8da2d/sharpemu-win-x64-ea8da2d.zip)** · `sharpemu-win-x64-ea8da2d.zip`  
-  Built from [`ea8da2d`](https://github.com/sharpemu/sharpemu/commit/ea8da2dde9c219cfca5d7907f12da10e06b66be4) on 2026-12-25 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/win-x64-ea8da2d)
+- **[Download for Windows (x64)](https://github.com/sharpemu/sharpemu-nightly/releases/download/win-x64-4bec27b/sharpemu-win-x64-4bec27b.zip)** · `sharpemu-win-x64-4bec27b.zip`  
+  Built from [`4bec27b`](https://github.com/sharpemu/sharpemu/commit/4bec27bac0e991831c6804dfab76cb90a07ff832) on 2026-12-25 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/win-x64-4bec27b)
 
 ### Linux
 
