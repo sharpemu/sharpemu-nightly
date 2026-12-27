@@ -21,8 +21,8 @@ The newest nightly build for each platform. This list updates itself after every
 
 ### macOS
 
-- **[Download the macOS app](https://github.com/sharpemu/sharpemu-nightly/releases/download/osx-x64-app-9c66e72/sharpemu-osx-x64-app-9c66e72.zip)** · `sharpemu-osx-x64-app-9c66e72.zip` — the `.app` bundle; pick this one if you are unsure.  
-  Built from [`9c66e72`](https://github.com/sharpemu/sharpemu-mac/commit/9c66e721b92b3e91843e85620c31425cd6a65d6b) on 2026-12-26 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/osx-x64-app-9c66e72)
+- **[Download the macOS app](https://github.com/sharpemu/sharpemu-nightly/releases/download/osx-x64-app-982c9a9/sharpemu-osx-x64-app-982c9a9.zip)** · `sharpemu-osx-x64-app-982c9a9.zip` — the `.app` bundle; pick this one if you are unsure.  
+  Built from [`982c9a9`](https://github.com/sharpemu/sharpemu-mac/commit/982c9a9dabdbadec8ad83339b924b00919a5ec8b) on 2026-12-27 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/osx-x64-app-982c9a9)
 - **[Download the macOS folder build](https://github.com/sharpemu/sharpemu-nightly/releases/download/osx-x64-982c9a9/sharpemu-osx-x64-982c9a9.tar.gz)** · `sharpemu-osx-x64-982c9a9.tar.gz` — the same build as a plain folder that runs the `SharpEmu` executable.  
   Built from [`982c9a9`](https://github.com/sharpemu/sharpemu-mac/commit/982c9a9dabdbadec8ad83339b924b00919a5ec8b) on 2026-12-27 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/osx-x64-982c9a9)
 
