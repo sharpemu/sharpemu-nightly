@@ -16,8 +16,8 @@ The newest nightly build for each platform. This list updates itself after every
 
 ### Linux
 
-- **[Download for Linux (x64)](https://github.com/sharpemu/sharpemu-nightly/releases/download/linux-x64-f18d704/sharpemu-linux-x64-f18d704.tar.gz)** · `sharpemu-linux-x64-f18d704.tar.gz`  
-  Built from [`f18d704`](https://github.com/sharpemu/sharpemu/commit/f18d70420e65b79bc02f1859d2085463f2b726ea) on 2027-01-02 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/linux-x64-f18d704)
+- **[Download for Linux (x64)](https://github.com/sharpemu/sharpemu-nightly/releases/download/linux-x64-d6b4e81/sharpemu-linux-x64-d6b4e81.tar.gz)** · `sharpemu-linux-x64-d6b4e81.tar.gz`  
+  Built from [`d6b4e81`](https://github.com/sharpemu/sharpemu/commit/d6b4e81bc0a74ae76d136a1cee5df624e788cc67) on 2027-01-02 · [release notes](https://github.com/sharpemu/sharpemu-nightly/releases/tag/linux-x64-d6b4e81)
 
 ### macOS
 
